@@ -1,0 +1,74 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #363636; /* Fundo escuro lateral da página */
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 960px;
+            background-color: #52d681; /* Fundo verde menta principal */
+            padding: 25px 15px 40px 15px;
+            min-height: 100vh;
+        }
+
+        header h1 {
+            color: #ffffff;
+            font-size: 26px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 20px 15px;
+            margin-bottom: 20px;
+            border: 1px solid #d1d1d1;
+        }
+
+        .card h2 {
+            color: #111111;
+            font-size: 19px;
+            font-weight: bold;
+            padding-bottom: 8px;
+            margin-bottom: 12px;
+            border-bottom: 1px dashed #999999; /* Linha pontilhada abaixo do título */
+        }
+
+        .card img {
+            width: 190px;
+            height: 130px;
+            object-fit: cover;
+            display: block;
+            margin-bottom: 15px;
+            border: 1px solid #eeeeee;
+        }
+
+        .card p {
+            color: #222222;
+            font-size: 13px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .card a {
+            color: #1a237e;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .card a:hover {
+            color: #3949ab;
+        }
